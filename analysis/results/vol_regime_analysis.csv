@@ -1,0 +1,7 @@
+regime,strategy,mean_pnl_std,sigma
+Low Vol (10%),Delta Hedge,0.04367261564131195,0.1
+Low Vol (10%),SAC Agent,0.05094954422034679,0.1
+Normal Vol (20%),Delta Hedge,0.07813847267989509,0.2
+Normal Vol (20%),SAC Agent,0.08569468016132242,0.2
+High Vol (40%),Delta Hedge,0.14808907889163364,0.4
+High Vol (40%),SAC Agent,0.17725550522098185,0.4

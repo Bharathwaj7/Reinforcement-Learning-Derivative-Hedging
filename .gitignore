@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+
+# Virtual environment
+rl-hedging-env/
+venv/
+env/
+
+# Training logs (large text files)
+*.txt
+sac_training_log.txt
+sac_calibrated_log.txt
+training_log.txt
+
+# Tensorboard logs (large, regeneratable)
+models/logs/
+
+# Model checkpoints — keep final models, ignore intermediate
+models/checkpoints/ppo_hedge_*
+models/checkpoints/sac_hedge_1*
+models/checkpoints/sac_hedge_2*
+models/checkpoints/sac_hedge_3*
+models/checkpoints/sac_hedge_4*
+# Keep: models/checkpoints/sac_hedge_final.zip
+# Keep: models/checkpoints/vec_normalize.pkl
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/     

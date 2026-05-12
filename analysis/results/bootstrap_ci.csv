@@ -1,0 +1,4 @@
+strategy,n_episodes,pnl_std_mean,pnl_std_ci_low,pnl_std_ci_high,sharpe_mean,sharpe_ci_low,sharpe_ci_high,total_pnl_mean,total_pnl_ci_low,total_pnl_ci_high
+Delta Hedge,138,0.302,0.2692,0.3408,1.0658,0.9013,1.2705,3.1037,2.6254,3.6203
+No Hedge,138,2.9218,2.7691,3.0732,-0.5072,-0.6939,-0.3338,-12.9432,-17.4823,-8.6053
+SAC Agent,138,0.3558,0.312,0.4034,0.9998,0.8206,1.2002,3.3561,2.824,3.9184
